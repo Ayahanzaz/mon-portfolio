@@ -5,7 +5,6 @@ Mon site personnel, en français et en anglais : parcours, projets, compétences
 
 ### 👉 [Voir le site en ligne](https://aya-hanzaz-portfolio.vercel.app/)
 
-![Aperçu du site](docs/apercu.png)
 
 ## ✨ À découvrir
 
